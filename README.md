@@ -62,3 +62,4 @@ Adopt one habit from day one: tag every daily note line that you would want to f
 Tana and Tana Personal Pro are products of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature behaviour may differ between releases.
 
 <!-- m:03946c2c16 -->
+
